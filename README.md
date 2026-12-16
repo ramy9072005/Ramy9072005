@@ -69,10 +69,10 @@ I lead enterprise-wide data management across **HR, Maintenance, Operations, Fin
 | Role | Company | Period |
 | :--- | :--- | :--- |
 | CEO | Ramyra Global | Nov 2026 – Present |
-| Head of Data Management | Arabian Drilling (AD) — Saudi Arabia | Aug 2014 – Present |
-| Material Supervisor & Data Controller | Sino Tharwa Drilling Co. — Egypt | Mar 2008 – Jul 2014 |
-| Senior Material Man & Maintenance Controller | Valve & Tools (VATCO) — Syria | Sep 2005 – Feb 2008 |
-| Material Man & IT Support | Egyptian Chinese Drilling Company (ECDC) — Egypt | Jan 2000 – Aug 2005 |
+| Head of Data Management | Arabian Drilling (AD) — Saudi Arabia | Aug 2014 – Sep 2026 |
+| Data Controller & Data Quality Supervisor | Sino Tharwa Drilling Co. — Egypt | Mar 2008 – Jul 2014 |
+| Equipment overhaul auditor and scheduler | Valve & Tools (VATCO) — Syria | Sep 2005 – Feb 2008 |
+| Rig Indicators Calibration Specialist & IT Support | Egyptian Chinese Drilling Company (ECDC) — Egypt | Jan 2000 – Aug 2005 |
 
 <h2 align="left" id="ramy-education">Education & Certifications</h2>
 
