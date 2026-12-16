@@ -15,7 +15,7 @@
 - :bar_chart: &nbsp;I turn manual processes into **automated workflows and live dashboards**
 - :shield: &nbsp;I care about **Data Governance, Data Quality and Security-by-Design**
 - :speech_balloon: &nbsp;I like to talk about **SAP**, **Power BI**, **FinOps** and **enterprise data platforms**
-- :computer: &nbsp;Connect with me on **[LinkedIn]**
+- :computer: &nbsp;Connect with me on **[www.linkedin.com/in/ramy-hamdy-awad-cdmp-332464145]**
 
 <br>
 
