@@ -1,5 +1,5 @@
 <h1 align="left" id="ramy-title">:wave: Hello there! I'm Ramy Hamdy Awad
-<h3 align="left">Head of Data Management & Projects · Data Governance · Digital Transformation · SAP Integration</h3>
+<h3 align="left">CEO · Head of Data Management & Projects · Data Governance · Digital Transformation · SAP Integration</h3>
 
 <p align="left">
   <a href="https://github.com/ramy9072005"><img src="https://komarev.com/ghpvc/?username=ramy9072005&color=blue" alt="profile views" /></a>
@@ -7,6 +7,8 @@
   <a href="mailto:ramy9072005@yahoo.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-6001D2?style=flat&logo=yahoo&logoColor=white"></a>
   <img alt="Location" src="https://img.shields.io/badge/Location-Dammam%2C%20Saudi%20Arabia-2E7D32?style=flat">
   <img alt="Certification" src="https://img.shields.io/badge/CDMP-Master%20Level-F2A900?style=flat">
+  <img alt="PMP" src="https://img.shields.io/badge/PMP-Certified-1F6FB2?style=flat">
+  <img alt="PMO-IP" src="https://img.shields.io/badge/PMO--IP-Certified-5C2D91?style=flat">
 </p>
 
 - :briefcase: &nbsp;I'm the **CEO** of **Ramyra Global** (since Nov 2026), Saudi Arabia
@@ -82,6 +84,8 @@ I lead enterprise-wide data management across **HR, Maintenance, Operations, Fin
 
 - :mortar_board: **B.Eng. Power Mechanical Engineering** — Menoufiya University, Egypt (1999)
 - :trophy: **CDMP — Certified Data Management Professional (Master Level)**
+- :trophy: **PMP — Project Management Professional**
+- :trophy: **PMO-IP Certified**
 - :star: **SAP Power User**, plus 100+ training courses in the last 5 years
 
 <h2 align="left" id="ramy-languages">Languages</h2>
