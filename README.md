@@ -9,7 +9,7 @@
   <img alt="Certification" src="https://img.shields.io/badge/CDMP-Master%20Level-F2A900?style=flat">
 </p>
 
-- :briefcase: &nbsp;I'm the **CEO** of **Ramyra Global** (since Nov 2026)
+- :briefcase: &nbsp;I'm the **CEO** of **Ramyra Global** (since Nov 2026), Saudi Arabia
 - :office: &nbsp;I was **Head of Data Management** at **Arabian Drilling (AD)**, Saudi Arabia
 - :oil_drum: &nbsp;**25+ years** in the oil & gas industry, **12+ years** leading data management
 - :bar_chart: &nbsp;I turn manual processes into **automated workflows and live dashboards**
