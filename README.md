@@ -10,7 +10,7 @@
 </p>
 
 - :briefcase: &nbsp;I'm the **CEO** of **Ramyra Global** (since Nov 2026)
-- :office: &nbsp;I'm currently **Head of Data Management** at **Arabian Drilling (AD)**, Saudi Arabia
+- :office: &nbsp;I Was **Head of Data Management** at **Arabian Drilling (AD)**, Saudi Arabia
 - :oil_drum: &nbsp;**25+ years** in the oil & gas industry, **12+ years** leading data management
 - :bar_chart: &nbsp;I turn manual processes into **automated workflows and live dashboards**
 - :shield: &nbsp;I care about **Data Governance, Data Quality and Security-by-Design**
