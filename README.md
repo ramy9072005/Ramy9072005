@@ -1,4 +1,4 @@
-<h1 align="left" id="ramy-title">:wave: Hello there! I'm Ramy Hamdy Awad</h1>
+<h1 align="left" id="ramy-title">:wave: Hello there! I'm Ramy Hamdy Awad
 <h3 align="left">Head of Data Management & Projects · Data Governance · Digital Transformation · SAP Integration</h3>
 
 <p align="left">
@@ -9,7 +9,8 @@
   <img alt="Certification" src="https://img.shields.io/badge/CDMP-Master%20Level-F2A900?style=flat">
 </p>
 
-- :office: &nbsp;I'm currently **Head of Data Management** at **Ramyra Global**, Saudi Arabia
+- :briefcase: &nbsp;I'm the **CEO** of **Ramyra Global** (since Nov 2026)
+- :office: &nbsp;I'm currently **Head of Data Management** at **Arabian Drilling (AD)**, Saudi Arabia
 - :oil_drum: &nbsp;**25+ years** in the oil & gas industry, **12+ years** leading data management
 - :bar_chart: &nbsp;I turn manual processes into **automated workflows and live dashboards**
 - :shield: &nbsp;I care about **Data Governance, Data Quality and Security-by-Design**
@@ -41,7 +42,7 @@ I lead enterprise-wide data management across **HR, Maintenance, Operations, Fin
 
 - :file_folder: **HR Digital Archive Center** — a secure, searchable archive that improves compliance and efficiency
 - :bar_chart: **Analytics Hub** — one platform combining operational data from all functions for strategy and performance
-- :cloud: **Ramyra Global Data Cloud Backup** — a backup solution for critical data to ensure continuity and security
+- :cloud: **Data Cloud Backup** — a backup solution for critical data to ensure continuity and security
 - :books: **Knowledge Center** — a central digital repository for technical and operational documentation
 - :gear: **Automation of Manual Solutions** — manual processes moved into live dashboards (LMS & Business Outlook)
 - :saudi_arabia: **Regulatory Compliance** — data practices aligned with KSA **PDPL** and **NDMO** requirements
@@ -67,7 +68,8 @@ I lead enterprise-wide data management across **HR, Maintenance, Operations, Fin
 
 | Role | Company | Period |
 | :--- | :--- | :--- |
-| Head of Data Management | Ramyra Global — Saudi Arabia | Aug 2014 – Present |
+| CEO | Ramyra Global | Nov 2026 – Present |
+| Head of Data Management | Arabian Drilling (AD) — Saudi Arabia | Aug 2014 – Present |
 | Material Supervisor & Data Controller | Sino Tharwa Drilling Co. — Egypt | Mar 2008 – Jul 2014 |
 | Senior Material Man & Maintenance Controller | Valve & Tools (VATCO) — Syria | Sep 2005 – Feb 2008 |
 | Material Man & IT Support | Egyptian Chinese Drilling Company (ECDC) — Egypt | Jan 2000 – Aug 2005 |
