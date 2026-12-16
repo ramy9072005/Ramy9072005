@@ -2,7 +2,7 @@
 <h3 align="left">Head of Data Management & Projects · Data Governance · Digital Transformation · SAP Integration</h3>
 
 <p align="left">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=blue" alt="profile views" /></a>
+  <a href="https://github.com/ramy9072005"><img src="https://komarev.com/ghpvc/?username=ramy9072005&color=blue" alt="profile views" /></a>
   <a href="https://www.linkedin.com/in/ramy-hamdy-awad-cdmp-332464145"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
   <a href="mailto:ramy9072005@yahoo.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-6001D2?style=flat&logo=yahoo&logoColor=white"></a>
   <img alt="Location" src="https://img.shields.io/badge/Location-Dammam%2C%20Saudi%20Arabia-2E7D32?style=flat">
@@ -62,13 +62,17 @@ I lead enterprise-wide data management across **HR, Maintenance, Operations, Fin
   <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black">
   <img alt="Tableau" src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white">
   <img alt="Microsoft 365" src="https://img.shields.io/badge/Microsoft%20365-D83B01?style=for-the-badge&logoColor=white">
+  <br>
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="Power Automate" src="https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logoColor=white">
 </p>
 
 <h2 align="left" id="ramy-experience">Experience</h2>
 
 | Role | Company | Period |
 | :--- | :--- | :--- |
-| CEO | Ramyra Global — Saudi Arabia | Nov 2026 – Present |
+| CEO | Ramyra Global — Saudi Arabia| Nov 2026 – Present |
 | Head of Data Management | Arabian Drilling (AD) — Saudi Arabia | Aug 2014 – Sep 2026 |
 | Data Controller & Data Quality Supervisor | Sino Tharwa Drilling Co. — Egypt | Mar 2008 – Jul 2014 |
 | Equipment overhaul auditor and scheduler | Valve & Tools (VATCO) — Syria | Sep 2005 – Feb 2008 |
