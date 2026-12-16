@@ -11,7 +11,7 @@
 
 - :briefcase: &nbsp;I'm the **CEO** of **Ramyra Global** (since Nov 2026), Saudi Arabia
 - :office: &nbsp;I was **Head of Data Management** at **Arabian Drilling (AD)**, Saudi Arabia
-- :oil_drum: &nbsp;**25+ years** in the oil & gas industry, **12+ years** leading data management
+- :oil_drum: &nbsp;**+25 years** in the oil & gas industry, **12+ years** leading data management
 - :bar_chart: &nbsp;I turn manual processes into **automated workflows and live dashboards**
 - :shield: &nbsp;I care about **Data Governance, Data Quality and Security-by-Design**
 - :speech_balloon: &nbsp;I like to talk about **SAP**, **Power BI**, **FinOps** and **enterprise data platforms**
