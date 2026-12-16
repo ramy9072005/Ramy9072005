@@ -1,99 +1,94 @@
-<h1 align="left" id="macropower-title">:wave: Hello there! I'm Ramy Hamdy Awad
-<h3 align="left">I do SW/SR/Platform/DevOps Engineering things</h3>
+<h1 align="left" id="ramy-title">:wave: Hello there! I'm Ramy Hamdy Awad</h1>
+<h3 align="left">Head of Data Management & Projects · Data Governance · Digital Transformation · SAP Integration</h3>
 
 <p align="left">
-  <a href="https://github.com/MacroPower/MacroPower"><img src="https://komarev.com/ghpvc/?username=macropower" alt="page views" /></a>
-  <a href="https://jacobcolvin.com"><img alt="Website" src="https://img.shields.io/website?url=https%3A%2F%2Fjacobcolvin.com"></a>
-  <a href="https://stackoverflow.com/users/4868262"><img alt="Stack Exchange reputation" src="https://img.shields.io/stackexchange/stackoverflow/r/4868262?color=orange&label=reputation&logo=stackoverflow"></a>
-  <a href="https://www.youtube.com/channel/UCZeubjnoztTC_RP_c4YOuYw"><img alt="YouTube Channel Views" src="https://img.shields.io/youtube/channel/views/UCZeubjnoztTC_RP_c4YOuYw?style=flat&logo=youtube"></a>
-  <a href="https://github.com/MacroPower?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/MacroPower?style=flat&logo=github"></a>
-  <a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme"><img alt="Awesome" src="https://awesome.re/mentioned-badge.svg"></a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=blue" alt="profile views" /></a>
+  <a href="YOUR_LINKEDIN_URL"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:ramy9072005@yahoo.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-6001D2?style=flat&logo=yahoo&logoColor=white"></a>
+  <img alt="Location" src="https://img.shields.io/badge/Location-Dammam%2C%20Saudi%20Arabia-2E7D32?style=flat">
+  <img alt="Certification" src="https://img.shields.io/badge/CDMP-Master%20Level-F2A900?style=flat">
 </p>
 
-<a href="#macropower-title"><img src="https://raw.githubusercontent.com/MacroPower/github-stats-transparent/output/generated/overview.svg" alt="macropower" align="right" /></a>
-
-- :office: &nbsp;I'm currently working at **[84.51°]**
-- :seedling: &nbsp;I’m currently working on my **[homelab]**
-- :speech_balloon: &nbsp;I like to talk about **K8s** and other **OSS**
-- :book: &nbsp;Learn more about my projects on my **[blog]**
-- :mailbox: &nbsp;Ask me anything on my **[issues page]**
+- :office: &nbsp;I'm currently **Head of Data Management** at **Ramyra Global**, Saudi Arabia
+- :oil_drum: &nbsp;**25+ years** in the oil & gas industry, **12+ years** leading data management
+- :bar_chart: &nbsp;I turn manual processes into **automated workflows and live dashboards**
+- :shield: &nbsp;I care about **Data Governance, Data Quality and Security-by-Design**
+- :speech_balloon: &nbsp;I like to talk about **SAP**, **Power BI**, **FinOps** and **enterprise data platforms**
 - :computer: &nbsp;Connect with me on **[LinkedIn]**
 
 <br>
 
-<h2 align="left" id="macropower-tech">Favorite Tech</h2>
+<h2 align="left" id="ramy-about">About Me</h2>
 
-> Tools, languages, and other things that I like to work with.
+> A data leader who bridges enterprise architecture and hands-on implementation.
 
-<table>
-  <tr>
-    <td align="center" width="96">
-      <a href="#macropower-tech"><img src="./img/go-original.svg" width="48" height="48" alt="Golang" /></a>
-      <br>Go
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech"><img src="./img/kcl-icon-color.svg" width="48" height="48" alt="KCL" /></a>
-      <br>KCL
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech"><img src="./img/typescript-original.svg" width="48" height="48" alt="TypeScript" /></a>
-      <br>TypeScript
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech"><img src="https://raw.githubusercontent.com/cncf/artwork/master/projects/kubernetes/icon/color/kubernetes-icon-color.svg" width="48" height="48" alt="Kubernetes" /></a>
-      <br>Kubernetes
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech"><img src="./img/dagger.svg" width="48" height="48" alt="Dagger" /></a>
-      <br>Dagger
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech"><img src="./img/nixos-original.svg" width="48" height="48" alt="Nix" /></a>
-      <br>Nix
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech"><img src="./img/tmux.svg" width="48" height="48" alt="Tmux" /></a>
-      <br>tmux
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech"><img src="./img/neovim-original.svg" width="48" height="48" alt="Neovim" /></a>
-      <br>nvim
-    </td>
-  </tr>
-</table>
+I lead enterprise-wide data management across **HR, Maintenance, Operations, Finance, Procurement and Inventory Control**. My focus is on making technology practical, governed and outcome-driven: data that is accurate, platforms that stay within security, financial and operational guardrails, and teams that know how to use them.
 
-<h2 align="left">Coding Activity</h2>
+<h2 align="left" id="ramy-expertise">What I Do</h2>
 
-> Total logged open-source coding time since 2020-07-19. Updated every 1 hour.
+| Area | Focus |
+| :--- | :--- |
+| :card_index_dividers: **Data Governance & Quality** | Policies, standards, audits and data quality assessments (CDMP) |
+| :rocket: **Digital Transformation** | Automating manual processes into live dashboards and self-service workflows |
+| :link: **SAP & Oracle Integration** | Connecting SAP applications to data workflows to cut manual errors |
+| :chart_with_upwards_trend: **KPI Reporting & Dashboards** | Executive dashboards for HR, Maintenance, Inventory, Procurement and Finance |
+| :lock: **Policy-as-Code & Compliance** | Automated compliance and security across cloud and on-premise environments |
+| :moneybag: **FinOps & Cost Control** | Platform budgets, cost centers, chargeback, spend limits and alerts |
+| :handshake: **Vendor & Cloud Governance** | Guardrails for how cloud providers, integrators and vendors access platforms |
+| :package: **Inventory & Materials** | Full inventory lifecycle, stock audits and procurement visibility |
 
-<!-- prettier-ignore-start -->
-<!-- START_SECTION:ascii_graph -->
+<h2 align="left" id="ramy-projects">Key Projects</h2>
 
-```
-  2204.6 hr  ┤╭────────────────────────────────────────────────────────────────────────────────────────────────── 
-  2204.6 hr  ┤│                                                                                                   
-  2204.6 hr  ┤│                                                                                                   
-  2204.6 hr  ┤│                                                                                                   
-  2204.6 hr  ┤│                                                                                                   
-  2204.5 hr  ┤│                                                                                                   
-  2204.5 hr  ┤│                                                                                                   
-  2204.5 hr  ┤│                                                                                                   
-  2204.5 hr  ┤│                                                                                                   
-  2204.5 hr  ┤│                                                                                                   
-  2204.5 hr  ┤│                                                                                                   
-  2204.4 hr  ┤│                                                                                                   
-  2204.4 hr  ┼╯                                                                                                   
-             ┼─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────┤ 
-            -7d           -6d           -5d           -4d           -3d           -2d           -1d           now
-```
+- :file_folder: **HR Digital Archive Center** — a secure, searchable archive that improves compliance and efficiency
+- :bar_chart: **Analytics Hub** — one platform combining operational data from all functions for strategy and performance
+- :cloud: **Ramyra Global Data Cloud Backup** — a backup solution for critical data to ensure continuity and security
+- :books: **Knowledge Center** — a central digital repository for technical and operational documentation
+- :gear: **Automation of Manual Solutions** — manual processes moved into live dashboards (LMS & Business Outlook)
+- :saudi_arabia: **Regulatory Compliance** — data practices aligned with KSA **PDPL** and **NDMO** requirements
+- :building_construction: **New Rigs Projects** — data management for new rig projects, improving inventory and procurement visibility
 
-<!-- END_SECTION:ascii_graph -->
-<!-- prettier-ignore-end -->
+<h2 align="left" id="ramy-tech">Tools & Technologies</h2>
+
+> Platforms and tools I work with every day.
+
+<p align="left">
+  <img alt="SAP S/4HANA" src="https://img.shields.io/badge/SAP-S%2F4HANA%20%7C%20ECC-0FAAFF?style=for-the-badge&logo=sap&logoColor=white">
+  <img alt="SAP SuccessFactors" src="https://img.shields.io/badge/SAP-SuccessFactors-0FAAFF?style=for-the-badge&logo=sap&logoColor=white">
+  <img alt="SAP Analytics Cloud" src="https://img.shields.io/badge/SAP-Analytics%20Cloud-0FAAFF?style=for-the-badge&logo=sap&logoColor=white">
+  <img alt="SAP Ariba" src="https://img.shields.io/badge/SAP-Ariba%20%7C%20Concur%20%7C%20Fieldglass-0FAAFF?style=for-the-badge&logo=sap&logoColor=white">
+  <br>
+  <img alt="Oracle" src="https://img.shields.io/badge/Oracle-Inventory%20%26%20Procurement-F80000?style=for-the-badge&logo=oracle&logoColor=white">
+  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black">
+  <img alt="Tableau" src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white">
+  <img alt="Microsoft 365" src="https://img.shields.io/badge/Microsoft%20365-D83B01?style=for-the-badge&logoColor=white">
+</p>
+
+<h2 align="left" id="ramy-experience">Experience</h2>
+
+| Role | Company | Period |
+| :--- | :--- | :--- |
+| Head of Data Management | Ramyra Global — Saudi Arabia | Aug 2014 – Present |
+| Material Supervisor & Data Controller | Sino Tharwa Drilling Co. — Egypt | Mar 2008 – Jul 2014 |
+| Senior Material Man & Maintenance Controller | Valve & Tools (VATCO) — Syria | Sep 2005 – Feb 2008 |
+| Material Man & IT Support | Egyptian Chinese Drilling Company (ECDC) — Egypt | Jan 2000 – Aug 2005 |
+
+<h2 align="left" id="ramy-education">Education & Certifications</h2>
+
+- :mortar_board: **B.Eng. Power Mechanical Engineering** — Menoufiya University, Egypt (1999)
+- :trophy: **CDMP — Certified Data Management Professional (Master Level)**
+- :star: **SAP Power User**, plus 100+ training courses in the last 5 years
+
+<h2 align="left" id="ramy-languages">Languages</h2>
+
+- :egypt: Arabic — Native
+- :gb: English — Fluent
+
+<br>
+
+<p align="left">
+  <i>Aligning people, processes and technology to deliver measurable impact.</i>
+</p>
 
 <!-- links -->
 
-[84.51°]: https://github.com/8451 "84.51° Github Home"
-[issues page]: https://github.com/MacroPower/MacroPower/issues "MacroPower/issues"
-[linkedin]: https://www.linkedin.com/in/colvinjm "Jacob Colvin LinkedIn"
-[homelab]: https://github.com/MacroPower/homelab "MacroPower/homelab"
-[blog]: https://jacobcolvin.com/posts/ "My Blog"
+[linkedin]: YOUR_LINKEDIN_URL "Ramy Hamdy Awad on LinkedIn"
