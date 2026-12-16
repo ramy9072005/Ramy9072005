@@ -3,7 +3,7 @@
 
 <p align="left">
   <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=blue" alt="profile views" /></a>
-  <a href="YOUR_LINKEDIN_URL"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/ramy-hamdy-awad-cdmp-332464145"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
   <a href="mailto:ramy9072005@yahoo.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-6001D2?style=flat&logo=yahoo&logoColor=white"></a>
   <img alt="Location" src="https://img.shields.io/badge/Location-Dammam%2C%20Saudi%20Arabia-2E7D32?style=flat">
   <img alt="Certification" src="https://img.shields.io/badge/CDMP-Master%20Level-F2A900?style=flat">
@@ -15,7 +15,7 @@
 - :bar_chart: &nbsp;I turn manual processes into **automated workflows and live dashboards**
 - :shield: &nbsp;I care about **Data Governance, Data Quality and Security-by-Design**
 - :speech_balloon: &nbsp;I like to talk about **SAP**, **Power BI**, **FinOps** and **enterprise data platforms**
-- :computer: &nbsp;Connect with me on **[LinkedIn]**
+- :computer: &nbsp;Connect with me on <a href="https://www.linkedin.com/in/ramy-hamdy-awad-cdmp-332464145"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" align="center" /></a>
 
 <br>
 
@@ -90,7 +90,3 @@ I lead enterprise-wide data management across **HR, Maintenance, Operations, Fin
 <p align="left">
   <i>Aligning people, processes and technology to deliver measurable impact.</i>
 </p>
-
-<!-- links -->
-
-[linkedin]: YOUR_LINKEDIN_URL "Ramy Hamdy Awad on LinkedIn"
